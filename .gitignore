@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Downloaded datasets (the lab 2/3 fingerprint data is included in the repo).
+lab6/data/
+lab7/data/
+
+# OS files
+.DS_Store
+Thumbs.db
