@@ -1,0 +1,89 @@
+{
+ "A_scratch": {
+  "softmax_acc": 0.10578512396694215,
+  "nn_acc": 0.19173553719008266,
+  "eer_heldout": 0.4142670846325528,
+  "auc_heldout": 0.6194055981612021,
+  "eer_pairs": 0.369,
+  "auc_pairs": 0.6894359999999999,
+  "best_acc_pairs": 0.637,
+  "n_genuine": 8825,
+  "n_impostor": 173885
+ },
+ "B_transfer": {
+  "softmax_acc": 0.7371900826446282,
+  "nn_acc": 0.7371900826446282,
+  "eer_heldout": 0.204355579674333,
+  "auc_heldout": 0.8823589984621564,
+  "eer_pairs": 0.20499999999999996,
+  "auc_pairs": 0.866916,
+  "best_acc_pairs": 0.801,
+  "n_genuine": 8825,
+  "n_impostor": 173885
+ },
+ "n_images": 3023,
+ "n_ids": 62,
+ "n_train": 2055,
+ "n_val": 363,
+ "n_test": 605,
+ "train_min_a": 70.0342118382454,
+ "train_min_b": 5.747829123338064,
+ "epochs_a": 60,
+ "epochs_b": 24,
+ "params_a": 1216542,
+ "params_b": 2430462,
+ "worst": [
+  [
+   "Hamid Karzai",
+   0.0,
+   4
+  ],
+  [
+   "Jeremy Greenstock",
+   0.0,
+   5
+  ],
+  [
+   "Bill Clinton",
+   0.16666666666666666,
+   6
+  ],
+  [
+   "Rudolph Giuliani",
+   0.2,
+   5
+  ],
+  [
+   "Tiger Woods",
+   0.2,
+   5
+  ]
+ ],
+ "best": [
+  [
+   "Jiang Zemin",
+   1.0,
+   4
+  ],
+  [
+   "Jose Maria Aznar",
+   1.0,
+   5
+  ],
+  [
+   "Kofi Annan",
+   1.0,
+   6
+  ],
+  [
+   "Luiz Inacio Lula da Silva",
+   1.0,
+   10
+  ],
+  [
+   "Nestor Kirchner",
+   1.0,
+   7
+  ]
+ ]
+}
